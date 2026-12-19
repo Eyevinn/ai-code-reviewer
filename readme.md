@@ -25,7 +25,7 @@
 
 ### Eyevinn Open Source Cloud mode
 
-If you want to run this project in a cloud environment you can run it as a service on [Eyevinn Open Source Cloud](https://www.osaas.io). All you need to do is to create a free account and try it out!
+If you want to run this project in a cloud environment you can run it as a service on [Eyevinn Open Source Cloud](https://www.liivo.ai/). All you need to do is to create a free account and try it out!
 
 ## Installation / Usage
 
